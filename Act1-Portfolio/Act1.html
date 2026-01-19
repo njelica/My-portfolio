@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name]'s Portfolio</title>
+    <style>
+        
+        body {
+            font-family: 'Times New Roman', Times, serif, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #FCF8F8;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        nav button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1em;
+            margin: 0 10px;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        nav button:hover {
+            text-decoration: none;
+        }
+
+        /* Main Content Styles */
+        main {
+            flex: 1;
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        section h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #007bff;
+        }
+
+        /* Home Section Styles */
+        .about-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .about-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .about-text {
+            text-align: justify;
+            max-width: 600px;
+        }
+        .about-text p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+
+        /* Skills Section Styles */
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            border: 5px solid #95d5ff
+            margin-bottom 20px;
+        }
+        li {
+            margin-bottom: 20px;
+        }
+
+        /* Projects Section Styles */
+        .project {
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            background-color: rgb(154, 231, 255);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .project h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        /* Reflection Section Styles */
+        .reflection ul {
+            list-style-type: none;
+            padding: 30;
+            border: 15px solid #ddd
+             box-shadow 0 2px 5px rgba(0,0,0,0.1);
+             background-color: rgb(154, 231, 255);
+              margin-bottom: 20px;
+              border-radius: 10px;
+        }
+        .reflection li {
+            margin-bottom: 30px;
+        }
+        .reflection strong {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Hidden Class for Sections */
+        .hidden {
+            display: none;
+        }
+
+        /* Responsive Design */
+        @media (min-width: 768px) {
+            .about-container {
+                flex-direction: row;
+                text-align: left;
+            }
+            .about-container img {
+                margin-right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Hi Im Anjeleca Avila</h1>
+        <nav>
+            <button onclick="showSection('home')">Home</button>
+            <button onclick="showSection('skills')">Skills</button>
+            <button onclick="showSection('projects')">Projects</button>
+            <button onclick="showSection('reflection')">Reflection</button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <h2>About Me</h2>
+            <div class="about-container">
+                <img src="1000007073.jpg" alt="Your Photo"> <!-- Replace with your photo -->
+                <div class="about-text">
+                    <p>Hi, I'm Anjeleca Avila I am 20 years old, live in Abra De Ilog , Occidental Mindoro, As of now I am third year college student.</p>
+                    <p><strong>Biggest Accomplishment:</strong> My greatest achievements so far are completing my school requirements,
+                         learning basic programming skills, and finishing our defense last year.</p>
+                    <p><strong>Area of Interest:</strong> I am interested in creating websites and web applications, especially learning how both the frontend and backend work together. </p>
+                    <p><strong>Goals:</strong>My goals is to learn basic IT skills, 
+                        improve my knowledge in computers and technology, and finish my studies so I can have a stable job in the future.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section hidden">
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Programming Languages:</strong> JavaScript, Python, HTML, CSS</li>
+                <li><strong>Tools/Frameworks:</strong> VS Code, Git</li>
+                <li><strong>Platforms:</strong> GitHub</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section hidden">
+            <h2>Projects</h2>
+            <div class="project">
+                <h3>Project 1: Web Portfolio</h3>
+                <p><strong>Description:</strong> A web portfolio is a personal website that shows information about me, my skills, projects, and interests in IT.
+                     It is used to present what I have learned and what I want to build in the future.</p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript.</p>
+            </div>
+            <div class="project">
+                <h3>Project 2: Simple Calculator</h3>
+                <p><strong>Description:</strong> A simple calculator is a basic application that can perform simple math operations such as addition, subtraction, multiplication, and division. 
+                    It helps users easily calculate numbers.</p>
+                <p><strong>Technologies:</strong> Vscode, Css.</p>
+            </div>
+        </section>
+
+        <!-- Reflection Section -->
+        <section id="reflection" class="section hidden reflection">
+            <h2>Reflection</h2>
+            <ul>
+                <li><strong>What technologies did you use and why?</strong> HTML for structure, CSS for styling to make it visually appealing, and JS for interactivity.</li>
+                <li><strong>Which parts were easiest?</strong> Adding content and basic HTML structure.</li>
+                <li><strong>Which parts were most challenging?</strong> Writing custom CSS for responsiveness.</li>
+                <li><strong>What technologies are you most interested in learning?</strong> I am interested in learning web development, networking, and databases because they will help me build better and more functional applications.</li>
+                <li><strong>What kind of applications do you want to build?</strong> I want to build simple and useful applications such as websites, basic systems, 
+                    and tools that can help people solve everyday problems and make tasks easier.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+
+    <!-- JavaScript for Navigation -->
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.add('hidden'));
+            
+            // Show the selected section
+            document.getElementById(sectionId).classList.remove('hidden');
+        }
+        
+        // Show home by default
+        showSection('home');
+    </script>
+</body>
+</html>
